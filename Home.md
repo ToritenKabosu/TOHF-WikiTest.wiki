@@ -5,9 +5,6 @@ TownOfHost-FunのWikiにようこそ！<br>
 
 ## 最新Releaseは[こちら](https://github.com/ToritenKabosu/TownOfHost-Fun/releases/latest/)
 
-**DiscordServer**
-[Discord](https://discord.gg/tKHPHTHDXw)
-
 ## Wikiについて
 
 こちらのWikiでは現在TownOfHost-Fun独自の役職のページしかありませんのでご注意ください。<br>
