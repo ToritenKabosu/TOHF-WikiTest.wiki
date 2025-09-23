@@ -75,13 +75,32 @@
 </details>
 <details close>
 <summary>マッドメイト系役職</summary>
+<h4>TOH-Fの役職</h4>
 ・ [[マッドマニピュレーター]]<br>
 ・ [[マッドマルター]]<br>
 ・ [[マッドミディアム]]<br>
 ・ [[マッドスケープゴーター]]<br>
+<h4>TOH・TOHKの役職</h4>
+<ul>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドメイト">マッドメイト</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドスニッチ">マッドスニッチ</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドガーディアン">マッドガーディアン</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドスーサイド">マッドスーサイド</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドトラッカー">マッドトラッカー</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドチェンジャー">マッドチェンジャー</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドベイト">マッドベイト</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドテラー">マッドテラー</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドリデュース">マッドリデュース</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドアベンジャー">マッドアベンジャー</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドジェスター">マッドジェスター</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドワーカー">マッドワーカー</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/サイドキックマッドメイト">サイドキックマッドメイト</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドメイト系役職の設定">マッドメイト系役職の設定</a></li>
+</ul>
 </details>
 <details close>
 <summary>クルーメイト陣営</summary>
+<h4>TOH-Fの役職</h4>
 ・ [[ブレーカー]]<br>
 ・ [[バグシェリフ]]<br>
 ・ [[カウントシェリフ]]<br>
@@ -94,12 +113,98 @@
 ・ [[霊媒師]]<br>
 ・ [[ベントトレーサー]]<br>
 ・ [[ボートチャージャー]]<br>
+<h4>AmongUsバニラ・TOH・TOHKの役職</h4>
+・ エンジニア<br>
+・ 科学者<br>
+・ トラッカー<br>
+・ ノイズメーカー<br>
+<ul>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/オールラウンダー">オールラウンダー</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ナイスアドナー">ナイスアドナー</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ナイスロガー">ナイスロガー</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/シェリフ">シェリフ</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/スイッチシェリフ">スイッチシェリフ</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ミーティングシェリフ">ミーティングシェリフ</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/狼少年">狼少年</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/占い師">占い師</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ぽんこつ占い師">ぽんこつ占い師</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/かけだし占い師">かけだし占い師</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/メイヤー">メイヤー</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/巫女">巫女</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/捜査官">捜査官</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ディクテーター">ディクテーター</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ホワイトハッカー">ホワイトハッカー</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/天秤">天秤</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ウルトラスター">ウルトラスター</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/タスクスター">タスクスター</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/パン屋">パン屋</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/エクスプレス">エクスプレス</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ストルナー">ストルナー</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ベイト">ベイト</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/インセンダー">インセンダー</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ギャスプ">ギャスプ</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ガードマスター">ガードマスター</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/君臨者">君臨者</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/トラッパー">トラッパー</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/スニッチ">スニッチ</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ドクター">ドクター</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/シーア">シーア</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/サイキック">サイキック</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ライター">ライター</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/スピードブースター">スピードブースター</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/タイムマネージャー">タイムマネージャー</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/サボタージュマスター">サボタージュマスター</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/キャンドルライター">キャンドルライター</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/シャイボーイ">シャイボーイ</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/雪だるま">雪だるま</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ウォーカー">ウォーカー</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/カムバッカー">カムバッカー</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/アンドロイド">アンドロイド</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/スタッフ">スタッフ</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/トイレファン">トイレファン</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ベントマスター">ベントマスター</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ベントオープナー">ベントオープナー</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ベントハンター">ベントハンター</a></li>
+</ul>
 </details>
 <details close>
 <summary>ニュートラル陣営</summary>
+<h4>TOH-Fの役職</h4>
 ・ [[悪女]]<br>
 ・ [[クラゲ]]<br>
 ・ [[盗撮魔]]<br>
 ・ [[シーカー]]<br>
 ・ [[ヤンデレ]]<br>
+<h4>TOH・TOHKの役職</h4>
+<ul>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ジャッカル">ジャッカル</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ジャッカルエイリアン">ジャッカルエイリアン</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ジャッカルマフィア">ジャッカルマフィア</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ジャッカルドール">ジャッカルドール</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/カウントキラー">カウントキラー</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ドッペルゲンガー">ドッペルゲンガー</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/死神">死神</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/リモートキラー">リモートキラー</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/エゴイスト">エゴイスト</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/アーソニスト">アーソニスト</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/シェフ">シェフ</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ペスト医師">ペスト医師</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/カースメーカー">カースメーカー</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ジェスター">ジェスター</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/エクスキューショナー">エクスキューショナー</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マドンナ">マドンナ</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マスメディア">マスメディア</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ヴァルチャー">ヴァルチャー</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ワーカホリック">ワーカホリック</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/サンタクロース">サンタクロース</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/バンカー">バンカー</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/妖狐">妖狐</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/モノクラー">モノクラー</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/オポチュニスト">オポチュニスト</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/怪盗">怪盗</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/テロリスト">テロリスト</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/裏切者">裏切者</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/シュレディンガーの猫">シュレディンガーの猫</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/バケネコ">バケネコ</a></li>
+</ul>
 </details>
