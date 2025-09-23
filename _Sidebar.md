@@ -39,7 +39,7 @@
 ・ [[霊媒師]]<br>
 ・ [[ベントトレーサー]]<br>
 ・ [[ボートチャージャー]]<br>
-</datails>
+</details>
 <details close>
 <summary>ニュートラル陣営</summary>
 ・ [[悪女]]<br>
@@ -47,4 +47,4 @@
 ・ [[盗撮魔]]<br>
 ・ [[シーカー]]<br>
 ・ [[ヤンデレ]]<br>
-</datails>
+</details>
