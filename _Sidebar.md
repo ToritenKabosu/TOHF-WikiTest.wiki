@@ -211,3 +211,5 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/バケネコ">バケネコ</a></li>
 </ul>
 </details>
+
+<summary>属性</summary>
