@@ -211,7 +211,3 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/バケネコ">バケネコ</a></li>
 </ul>
 </details>
-<details close>
-<summary>属性</summary>
-<h4>TOH-Fの属性</h4>
-[[フェイラー]]<br>
