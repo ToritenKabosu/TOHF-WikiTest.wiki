@@ -213,6 +213,19 @@
 </details>
 
 <details close>
+<summary>属性</summary>
+・ [[ディギング]]<br>
+・ [[ディレイ]]<br>
+・ [[シャイン]]<br>
+・ [[テイキング]]<br>
+・ [[タイムキーピング]]<br>
+・ [[トイレット]]<br>
+・ [[フェイラー]]<br>
+・ [[ノンカウンティング]]<br>
+・ [[ウェークリング]]<br>
+</details>
+
+<details close>
 <summary>その他の役職/属性</summary>
 ・ [[悪女ラバーズ]]<br>
 ・ [[悪女キープ]]<br>
