@@ -211,3 +211,9 @@
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/バケネコ">バケネコ</a></li>
 </ul>
 </details>
+
+<details close>
+<summary>その他の役職/属性</summary>
+・ [[悪女ラバーズ]]<br>
+・ [[悪女キープ]]<br>
+</details>
