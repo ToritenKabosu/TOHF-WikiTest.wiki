@@ -25,7 +25,8 @@
 ・ [[サバイブキラー]]<br>
 <h4>AmongUsバニラ・TOH・TOHKの役職</h4>
 ・ シェイプシフター<br>
-※TOH-KのWikiページへ移動します
+・ バイパー<br>
+※TOH-KのWikiページへ移動します<br>
 <ul>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/エイリアン">エイリアン</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ハイジャックエイリアン">ハイジャックエイリアン</a></li>
