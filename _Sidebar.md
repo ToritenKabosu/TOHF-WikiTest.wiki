@@ -24,6 +24,7 @@
 ・ [[サバイブキラー]]<br>
 <h4>AmongUsバニラ・TOH・TOHKの役職</h4>
 ・ シェイプシフター<br>
+※TOH-KのWikiページに推移します
 <ul>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/エイリアン">エイリアン</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ハイジャックエイリアン">ハイジャックエイリアン</a></li>
@@ -85,6 +86,7 @@
 ・ [[マッドミディアム]]<br>
 ・ [[マッドスケープゴーター]]<br>
 <h4>TOH・TOHKの役職</h4>
+※TOH-KのWikiページに推移します
 <ul>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドメイト">マッドメイト</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドスニッチ">マッドスニッチ</a></li>
@@ -122,6 +124,7 @@
 ・ 科学者<br>
 ・ トラッカー<br>
 ・ ノイズメーカー<br>
+※TOH-KのWikiページに推移します
 <ul>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/オールラウンダー">オールラウンダー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ナイスアドナー">ナイスアドナー</a></li>
@@ -180,6 +183,7 @@
 ・ [[シーカー]]<br>
 ・ [[ヤンデレ]]<br>
 <h4>TOH・TOHKの役職</h4>
+※TOH-KのWikiページに推移します
 <ul>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ジャッカル">ジャッカル</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ジャッカルエイリアン">ジャッカルエイリアン</a></li>
@@ -224,6 +228,9 @@
 ・ [[フェイラー]]<br>
 ・ [[ノンカウンティング]]<br>
 ・ [[ウェークリング]]<br>
+
+TOH/TOH-K
+※TOH-KのWikiページに推移します
 </details>
 
 <details close>
