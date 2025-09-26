@@ -25,7 +25,7 @@
 ・ [[サバイブキラー]]<br>
 <h4>AmongUsバニラ・TOH・TOHKの役職</h4>
 ・ シェイプシフター<br>
-※TOH-KのWikiページに推移します
+※TOH-KのWikiページへ移動します
 <ul>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/エイリアン">エイリアン</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ハイジャックエイリアン">ハイジャックエイリアン</a></li>
@@ -87,7 +87,7 @@
 ・ [[マッドミディアム]]<br>
 ・ [[マッドスケープゴーター]]<br>
 <h4>TOH・TOHKの役職</h4>
-※TOH-KのWikiページに推移します
+※TOH-KのWikiページへ移動します
 <ul>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドメイト">マッドメイト</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マッドスニッチ">マッドスニッチ</a></li>
@@ -125,7 +125,7 @@
 ・ 科学者<br>
 ・ トラッカー<br>
 ・ ノイズメーカー<br>
-※TOH-KのWikiページに推移します
+※TOH-KのWikiページへ移動します
 <ul>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/オールラウンダー">オールラウンダー</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ナイスアドナー">ナイスアドナー</a></li>
@@ -184,7 +184,7 @@
 ・ [[シーカー]]<br>
 ・ [[ヤンデレ]]<br>
 <h4>TOH・TOHKの役職</h4>
-※TOH-KのWikiページに推移します
+※TOH-KのWikiページへ移動します
 <ul>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ジャッカル">ジャッカル</a></li>
   <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ジャッカルエイリアン">ジャッカルエイリアン</a></li>
@@ -220,6 +220,7 @@
 
 <details close>
 <summary>属性</summary>
+<h4>TOH-Fの役職</h4>
 ・ [[ディギング]]<br>
 ・ [[ディレイ]]<br>
 ・ [[シャイン]]<br>
@@ -230,8 +231,44 @@
 ・ [[ノンカウンティング]]<br>
 ・ [[ウェークリング]]<br>
 
-TOH/TOH-K
-※TOH-KのWikiページに推移します
+<h4>TOH・TOHKの属性</h4>
+※TOH-KのWikiページへ移動します
+
+<ul>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/徒党">徒党</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/天邪鬼">天邪鬼</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ラストインポスター">ラストインポスター</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ラストニュートラル">ラストニュートラル</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ワークホース">ワークホース</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ゲッサー">ゲッサー</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/シリアル">シリアル</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マジックハンド">マジックハンド</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/コネクティング">コネクティング</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ウォッチング">ウォッチング</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/プラスポート">プラスポート</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/タイブレーカー">タイブレーカー</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/オートプシー">オートプシー</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/リベンジャー">リベンジャー</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/スピーディング">スピーディング</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ガーディング">ガーディング</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/マネジメント">マネジメント</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/シーイング">シーイング</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/オープナー">オープナー</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ライティング">ライティング</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ムーン">ムーン</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/アムネシア">アムネシア</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/スロースターター">スロースターター</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ノットヴォウター">ノットヴォウター</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/イレクター">イレクター</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/インフォプアー">インフォプアー</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ノンレポート">ノンレポート</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/トランスパレント">トランスパレント</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/ウォーター">ウォーター</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/クラムシー">クラムシー</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/スラッカー">スラッカー</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/属性を付与する">属性を付与する</a></li>
+</ul>
+
 </details>
 
 <details close>
