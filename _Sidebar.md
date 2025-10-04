@@ -277,3 +277,12 @@
 ・ [[悪女ラバーズ]]<br>
 ・ [[悪女キープ]]<br>
 </details>
+
+****
+
+<details close>
+<summary>TOH-Fの機能</summary>
+・ [[CustomPromation]]<br>
+・ [[チャットコマンド]]<br>
+・ [[排他設定(SNRより移植)]]<br>
+</details>
