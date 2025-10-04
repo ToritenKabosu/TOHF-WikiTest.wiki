@@ -280,7 +280,7 @@
 
 ****
 
-<details close>
+<details open>
 <summary>TOH-Fの機能</summary>
 ・ [[CustomPromation]]<br>
 ・ [[チャットコマンド]]<br>
