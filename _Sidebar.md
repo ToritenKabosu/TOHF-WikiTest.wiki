@@ -276,8 +276,18 @@
 
 <details close>
 <summary>その他の役職/属性</summary>
+<h4>TOH-Fの役職</h4>
 ・ [[悪女ラバーズ]]<br>
 ・ [[悪女キープ]]<br>
+<h4>TOH・TOHKの役職</h4>
+※TOH-KのWikiページへ移動します
+<ul>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/空虚者">空虚者</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/エフィシェンシー">エフィシェンシー</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/狐">狐</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/トロール">トロール</a></li>
+  <li><a href="https://github.com/KYMario/TownOfHost-K/wiki/プレイヤー">プレイヤー</a></li>
+</ul>
 </details>
 
 ****
