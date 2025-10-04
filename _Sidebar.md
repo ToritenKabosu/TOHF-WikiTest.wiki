@@ -6,6 +6,7 @@
 [[クライアント対応について]]
 
 ****
+[[アビリティマーク一覧]]<br>
 
 <details close>
 <summary>インポスター陣営</summary>
