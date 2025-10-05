@@ -2,9 +2,9 @@
 以下の ファイル/フォルダのファイル は、「とり天/かぼす」が作成しています。<br>
 - `./Resources/TownOfHost-Fun.png`
 - `./Resources/April/`
-- `./Resources/Button/Toriten&Kabosu/`
+- `./Resources/Button/ToritenAndKabosu/`
 - `./Resources/GameButton/`
-- `./Resources/Label/Toriten&Kabosu/`
+- `./Resources/Label/ToritenAndKabosu/`
 
 また、以下の ファイル/フォルダのファイル は、「海月」さんが作成されています。<br>
 - `./Resources/Button/Kurage/`
