@@ -57,7 +57,7 @@ DiscordのDM機能で`@mk088828`までご連絡お願いします。<br>
 [Githubロゴ配布ページ](https://github.com/logos)<br>
 [Discordロゴ配布ページ](https://discord.com/branding)<br>
 ### Github/Discordのロゴの背景、MenuBackground.pngについて
-以下の画像を、「とり天/かぼす、海月さんが作成した画像について」の禁止事項の例外とします<br>
+以下の画像を、「とり天/かぼす、海月さん、ぬーんさんが作成した画像について」の禁止事項の例外とします<br>
 - `./Resources/DiscordLogo_Background.png`
 - `./Resources/GithubLogo_Background.png`
 - `./Resources/MenuBackground.png`
