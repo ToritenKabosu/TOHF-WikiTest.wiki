@@ -52,6 +52,18 @@ DiscordのDM機能で`@tunakankurage`又は`@toritenkabosu`までご連絡お願
 
 ****
 
-## ここに記載がないファイルは?
+## その他のファイル
+### Github/Discordのロゴについて
+<a href="https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/クレジット#メニュー画面のgithubdiscordアイコンについて">クレジット</a>にも記載してある通り、`./Resources/GithubLogo.png`、`./Resources/DiscordLogo.png`はそれぞれの公式サイトから取得した公式ロゴです。<br>
+<b>これらのロゴを使用する際は、本ModのResourcesフォルダからではなく、以下の公式配布ページからダウンロードし、各サービスの利用条件に従ってください。</b><br>
+[Githubロゴ配布ページ](https://github.com/logos)<br>
+[Discordロゴ配布ページ](https://discord.com/branding)<br>
+### Github/Discordのロゴの背景、MenuBackground.pngについて
+以下の画像を、「とり天/かぼす、海月さんが作成した画像について」の禁止事項の例外とします<br>
+- `./Resources/DiscordLogo_Background.png`
+- `./Resources/GithubLogo_Background.png`
+- `./Resources/MenuBackground.png`
+
+## ここに記載がないファイルについて
 上記に記載がないファイルは、主にTownOfHost-K様が制作されたものです。<br>
 使用条件については、[こちらのガイドライン](https://github.com/KYMario/TownOfHost-K/wiki/%E3%83%9C%E3%82%BF%E3%83%B3%E7%AD%89%E3%81%AE%E7%94%BB%E5%83%8F%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)をご確認ください。
