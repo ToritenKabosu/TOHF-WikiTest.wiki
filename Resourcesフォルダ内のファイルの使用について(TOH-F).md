@@ -1,6 +1,4 @@
 # Resourcesフォルダ内のファイルの使用について
-****
-## とり天/かぼす、海月さん、ぬーんさんが作成した画像について
 以下の ファイル/フォルダのファイル は、「とり天/かぼす」が作成しています。<br>
 - `./Resources/TownOfHost-Fun.png`
 - `./Resources/April/`
@@ -48,7 +46,6 @@ DiscordのDM機能で`@mk088828`までご連絡お願いします。<br>
 ### 対象画像についての注意
 これは「とり天/かぼす」と「海月」さんと「ぬーん」さんが作成した画像に限ります。<br>
 <b>他の制作者による画像については、それぞれの制作者様にご確認ください。</b>
-****
 
 ## その他のファイル
 ### Github/Discordのロゴについて
@@ -57,7 +54,7 @@ DiscordのDM機能で`@mk088828`までご連絡お願いします。<br>
 [Githubロゴ配布ページ](https://github.com/logos)<br>
 [Discordロゴ配布ページ](https://discord.com/branding)<br>
 ### Github/Discordのロゴの背景、MenuBackground.pngについて
-以下の画像を、「とり天/かぼす、海月さん、ぬーんさんが作成した画像について」の禁止事項の例外とします<br>
+以下の画像を、上記の禁止事項の例外とします<br>
 - `./Resources/DiscordLogo_Background.png`
 - `./Resources/GithubLogo_Background.png`
 - `./Resources/MenuBackground.png`
