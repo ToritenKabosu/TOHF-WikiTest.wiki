@@ -45,7 +45,7 @@ DiscordのDM機能で`@tunakankurage`又は`@toritenkabosu`までご連絡お願
 ****
 ## ぬーんさんが作成した画像について
 以下の ファイル/フォルダのファイル は、「ぬーん」さんが作成されています。<br>
-- `./Resources/Tab/`のAddons/Combinations類以外
+- `./Resources/Tab/`のAddons類、Combinations類以外
 
 現在、ガイドラインについては「ぬーん」さんと連絡を取っている最中です。<br>
 ガイドラインが確定するまで、上記の「とり天/かぼす、海月さんが作成した画像について」に準じてご利用ください。<br>
