@@ -7,6 +7,7 @@
 - `./Resources/Button/Toriten&Kabosu/`
 - `./Resources/GameButton/`
 - `./Resources/Label/Toriten&Kabosu/`
+
 また、以下の ファイル/フォルダのファイル は、「海月」さんが作成されています。<br>
 - `./Resources/Button/Kurage/`
 
