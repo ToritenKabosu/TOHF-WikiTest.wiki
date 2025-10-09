@@ -1,5 +1,5 @@
 **[[Home]]**<br>
-<a href="https://github.com/KYMario/TownOfHost-Fun/wiki/Languages">🌐Languages</a>
+<a href="https://github.com/ToritenKabosu/TownOfHost-Fun/wiki/Languages">🌐Languages</a>
 ****
 
 <b>[[利用規約]]</b><br>
